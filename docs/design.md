@@ -65,7 +65,7 @@ By the builder (change any of these):
 
 ## What testing the real tools showed
 
-Checked on 2026-12-23 against a fake model on this PC, so no plan usage was spent:
+Checked on 2026-12-23 against a fake model on the same PC, so these checks spent no plan usage:
 Claude Code 2.1.302, Codex 0.180.0, OpenCode 1.19.6, Kimi Code 2.10.2.
 
 - **Claude Code reads files named with `@path` in a message, even with every tool off.**
@@ -80,5 +80,9 @@ Claude Code 2.1.302, Codex 0.180.0, OpenCode 1.19.6, Kimi Code 2.10.2.
 - Kimi Code expands `${name}` in agent files, so that sequence is broken up on the way in
   and restored on the way out. It does not report tokens, so those are estimated.
 
-Not checked: a real model's answer through any of the four tools, and the plan usage of a
-signed-in Codex, whose format comes from Codex's own description of its interface.
+Also on 2026-12-23, one real question went through the released 0.1.0 program to Claude Haiku
+on a Pro plan. The answer was right, its 598 tokens were counted, and it took 10 seconds,
+including the first reading of the plan's limits.
+
+Not checked: a real model's answer through Codex, OpenCode or Kimi Code, and the plan usage of
+a signed-in Codex, whose format comes from Codex's own description of its interface.
