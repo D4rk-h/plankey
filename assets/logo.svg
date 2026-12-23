@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 24 128 80" role="img" aria-label="plankey: a key whose head is a usage gauge">
-  <g fill="none" stroke="#2f9e6e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="40" cy="64" r="26" stroke-opacity=".3"/>
-    <path d="M66 64A26 26 0 1 1 40 38"/>
-    <path d="M66 64H116V82M94 64V78"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="plankey: the reduced Planck constant, with a key as its bar">
+  <g fill="none" stroke="#2f9e6e" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 12V116M52 84A24 24 0 0 1 100 84V116"/>
+    <g stroke="#d9912b">
+      <path d="M34 36H104V22M86 36V26"/>
+      <circle cx="21" cy="36" r="13"/>
+    </g>
   </g>
 </svg>
