@@ -2,6 +2,9 @@
 name = "plankey"
 version = "0.1.0"
 edition = "2024"
+description = "Use your own coding plan from your own apps, through a local API key"
+license = "Apache-2.0"
+repository = "https://github.com/D4rk-h/plankey"
 
 [dependencies]
 async-stream = "0.3.6"

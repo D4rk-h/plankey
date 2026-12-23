@@ -145,3 +145,7 @@ cargo clippy --all-targets -- -D warnings
 
 The tests use pretend tools and never call a model. [docs/design.md](docs/design.md) explains the
 structure; `tests/architecture.rs` fails if a dependency points the wrong way.
+
+## License
+
+[Apache License 2.0](LICENSE)
