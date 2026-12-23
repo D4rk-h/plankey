@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="plankey: the reduced Planck constant, with a tilted key as its bar">
   <g fill="none" stroke="#2f9e6e" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
-    <path stroke-opacity=".22" stroke-linecap="butt" d="M71 20V125M71 98A16.5 16.5 0 0 1 104 98V125"/>
+    <path stroke-opacity=".22" stroke-linecap="butt" d="M71 20V111M71 98A16.5 16.5 0 0 1 104 98V111"/>
     <g transform="translate(30 76) rotate(-25)">
       <circle r="20" stroke-opacity=".3"/>
       <path d="M20 0A20 20 0 1 1 0 -20M20 0H88V16M68 0V12"/>
