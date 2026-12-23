@@ -2,10 +2,19 @@
 
 # plankey
 
-Use the coding plan you already pay for from your own apps, through an API key that
-only works on your PC. Works with Claude Code, Codex, OpenCode and Kimi Code.
+**Use the AI plan you already pay for in any local app that accepts an OpenAI-style key.**
+
+Apps that ask for an API key normally charge you per call, even if you already pay for a plan.
+plankey gives them a key that uses your Claude Code, Codex, OpenCode or Kimi Code plan instead,
+with usage warnings, a cap for each app, and a choice of model and effort.
+
+- **Good for:** your own scripts and desktop apps that work with text and can wait a few seconds.
+- **Not for:** websites and cloud services, which cannot reach your PC, or sharing your plan with
+  other people.
 
 plankey runs the official tools you are signed in to. It never sees your password or token.
+The providers have their own rules, and personal use with Claude is a grey area:
+see [What the providers allow](#what-the-providers-allow).
 
 ## Start
 
