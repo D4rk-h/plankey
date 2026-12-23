@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 24 128 80" role="img" aria-label="plankey: a key whose head is a usage gauge">
+  <g fill="none" stroke="#2f9e6e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="40" cy="64" r="26" stroke-opacity=".3"/>
+    <path d="M66 64A26 26 0 1 1 40 38"/>
+    <path d="M66 64H116V82M94 64V78"/>
+  </g>
+</svg>

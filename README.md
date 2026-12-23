@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.svg" width="128" alt="plankey logo"></p>
+
 # plankey
 
 Use the coding plan you already pay for from your own apps, through an API key that
@@ -148,4 +150,4 @@ structure; `tests/architecture.rs` fails if a dependency points the wrong way.
 
 ## License
 
-[Apache License 2.0](LICENSE)
+[GNU General Public License v3.0](LICENSE)
