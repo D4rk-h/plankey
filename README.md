@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo.svg" width="128" alt="plankey logo: the Planck constant with a key as its bar"></p>
+<p align="center"><img src="assets/logo.svg" width="128" alt="plankey logo: a tilted key as the bar of the reduced Planck constant"></p>
 
 # plankey
 
